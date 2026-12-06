@@ -1,0 +1,31 @@
+{
+  "name": { "ja": "泉 里香", "kana": "いずみ りか", "en": "Rika Izumi" },
+  "former_stage_names": ["浜千咲 (Chisaki Hama)", "梨華 (Rika)", "泉里果"],
+  "birth_date": "1988-10-11",
+  "birthplace": "京都府京都市伏見区, Japan",
+  "blood_type": "A",
+  "height_cm": 166,
+  "education": "明治大学文学部 英米文学専攻",
+  "occupations": ["fashion model", "gravure model", "actress", "singer"],
+  "debut": { "year": 2003, "as": "melon exclusive model (浜千咲)" },
+  "agency": "Stardust Promotion",
+  "spouse": { "name": "谷口彰悟 (Shōgo Taniguchi)", "announced": "2025-06-25" },
+  "notable_roles": [
+    { "year": "2003-2004", "title": "美少女戦士セーラームーン (live action)", "role": "水野亜美 / Sailor Mercury" },
+    { "year": "2013-2014", "title": "仮面ライダー鎧武", "role": "葛葉晶" },
+    { "year": "2021", "title": "高嶺のハナさん", "role": "高嶺華 (first lead role)" },
+    { "year": "2022-2026", "title": "正直不動産", "role": "榎本美波" },
+    { "year": "2024", "title": "光る君へ", "role": "和泉式部" }
+  ],
+  "exclusive_model": ["melon (2003-2005)", "Ray (2008-2016)", "Oggi (2019-)"],
+  "photobooks": ["Rika! (2017)", "Madeira (2020)"],
+  "awards": ["ネイルクイーン 2019", "トップカバーアワード 2023 ファッション部門賞"],
+  "hobbies": ["Pilates", "bowling", "cooking", "baking", "nail art", "watching F1"],
+  "links": {
+    "official": "https://www.stardust.co.jp/section1/profile/izumirika.html",
+    "instagram": "https://www.instagram.com/rika_izumi_/",
+    "wikipedia_ja": "https://ja.wikipedia.org/wiki/泉里香",
+    "wikipedia_en": "https://en.wikipedia.org/wiki/Rika_Izumi"
+  },
+  "sources_as_of": "2026-12"
+}
